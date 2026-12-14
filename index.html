@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nina Nordström · Tools</title>
+<meta name="description" content="Two browser tools by Nina Nordström, vibe-coded with Claude: Waterline Compositor and the Watercolour tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3efe7;--ink:#1d2a33;--mut:#5b6670;--teal:#1f4e5f;--line:#d9d2c4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(26px,3vw,34px);margin:18px 0 8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
+header{padding:clamp(40px,7vw,88px) 0 clamp(24px,4vw,40px)}
+header p{color:var(--mut);max-width:60ch;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(20px,3vw,36px);padding-bottom:64px}
+a.card{display:block;color:inherit;text-decoration:none;background:#fffdf8;border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 32px rgba(29,42,51,.14);outline:none}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}
+.card div{padding:6px 24px 26px}
+.card p{margin:0 0 14px;color:var(--mut)}
+.go{color:var(--teal);font-weight:600}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>Tools</h1>
+<p>Two browser tools I built by describing what I needed to Claude and testing them on my own pictures. Both run entirely in your browser: your photos are never uploaded.</p>
+</header>
+<main class="wrap grid">
+<a class="card" href="/waterline/">
+<img src="waterline.jpg" alt="Waterline Compositor with a ferry floating in a canal between red buildings">
+<div>
+<h2>Waterline Compositor</h2>
+<p>Place pictures of a boat on any background and let them float naturally in the water, with a waterline, mirrored reflection, ripples and wake. Includes a lava-melt style, a cut-out editor and A4 export at 300 dpi.</p>
+<span class="go">Open the tool →</span>
+</div>
+</a>
+<a class="card" href="/watercolour/">
+<img src="watercolour.jpg" alt="A website header painted as a watercolour, with the headline kept sharp">
+<div>
+<h2>Watercolour tool</h2>
+<p>Turn a too-perfect photo into a watercolour painting on paper. Control how runny the paint is and how far it drifts from the photo, and keep text clear with a brush, so marketing pictures feel hand-made and still work.</p>
+<span class="go">Open the tool →</span>
+</div>
+</a>
+</main>
+<footer class="wrap">Nina Nordström · AI and Design, Högskolan i Borås · 2026</footer>
+</body>
+</html>
